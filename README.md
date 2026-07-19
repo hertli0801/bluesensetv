@@ -50,6 +50,4 @@ BlueSenseTV es una aplicación IoT bidireccional que permite:
 | HC-SR04 | Sensor ultrasónico |
 | Módulo Relé 5V | Control de bomba de agua |
 
-## 👩‍💻 Autora
 
-**Lilia Hernandez Tun** — [@hertli0801](https://github.com/hertli0801)
