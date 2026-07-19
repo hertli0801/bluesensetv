@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "335591121577",
+    "firebase_url": "https://proyect-iot-757bb-default-rtdb.firebaseio.com",
+    "project_id": "proyect-iot-757bb",
+    "storage_bucket": "proyect-iot-757bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335591121577:android:16b1afacef7ed526cd3fb8",
+        "android_client_info": {
+          "package_name": "com.example.bluesensetv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAj73WXoyWEfFY2uil1W1HC58tBZEog-_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335591121577:android:ff04ac1aa005946dcd3fb8",
+        "android_client_info": {
+          "package_name": "com.example.bluesensewear"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAj73WXoyWEfFY2uil1W1HC58tBZEog-_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
